@@ -11,6 +11,10 @@ public class FizzBuzz {
             return "Fizz";
         }
 
+        if (n % 5 == 0) {
+            return "Buzz";
+        }
+
         throw new UnsupportedOperationException("TODO: implement FizzBuzz.convert");
     }
 }

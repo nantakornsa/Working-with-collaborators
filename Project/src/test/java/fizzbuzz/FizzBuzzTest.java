@@ -17,4 +17,9 @@ class FizzBuzzTest {
     void returnsFizzForMultipleOfThree() {
         assertEquals("Fizz", game.convert(3));
     }
+
+    @Test
+    void returnsBuzzForMultipleOfFive() {
+        assertEquals("Buzz", game.convert(5));
+    }
 }
