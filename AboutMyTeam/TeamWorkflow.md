@@ -2,8 +2,7 @@
 
 **วิชา:** CP353004 Software Engineering ปีการศึกษา 2/2569
 **กิจกรรม:** Lab#3.3 Working with collaborators (Fizz Buzz ด้วย TDD)
-**ชื่อทีม:** `<ชื่อทีม>`
-**Team repository:** `<ลิงก์ GitHub>`
+**Team repository:** `https://github.com/nantakornsa/Working-with-collaborators.git`
 
 ---
 
@@ -11,9 +10,9 @@
 
 | ลำดับ | ชื่อ-นามสกุล | รหัสนักศึกษา | GitHub Username | Branch | บทบาท Git | ส่วนโค้ดที่รับผิดชอบ |
 |---|---|---|---|---|---|---|
-| 1 | `<ชื่อ A>` | `<รหัส>` | `<username>` | `Name_1234` | Repo Owner | Fizz (ผลคูณของ 3) |
-| 2 | `<ชื่อ B>` | `<รหัส>` | `<username>` | `Name_5678` | Documentation Lead | Buzz (ผลคูณของ 5) |
-| 3 | `<ชื่อ C>` | `<รหัส>` | `<username>` | `Name_9012` | Integrator | FizzBuzz + Main (พิมพ์ 1-100) |
+| 1 | `นายนันทกร แสวงจิตร` | `653380043-4` | `nantakornsa` | `nantakorn_085-0` | Repo Owner | Fizz (ผลคูณของ 3) |
+| 2 | `นายพิชญพงษ์ ทองแม้น` | `673380595-7` | `pitchayapongt` | `pitchayapong_595-7` | Documentation Lead | Buzz (ผลคูณของ 5) |
+| 3 | `นางสาวกัญญาภัค ทองวิเศษ` | `673380391-3` | `kanyaphak-th06` | `kanyaphak_391-3` | Integrator | FizzBuzz + Main (พิมพ์ 1-100) |
 
 ### หน้าที่ของแต่ละบทบาท
 
@@ -94,49 +93,8 @@
 
 ---
 
-## 4. แผนงานและไทม์ไลน์
-
-| ช่วง | กิจกรรม | ผู้รับผิดชอบ | สถานะ |
-|---|---|---|---|
-| 0 | ประชุมตกลง interface, ชื่อไฟล์, ชื่อ branch | ทุกคน | ☐ |
-| 1 | สร้าง repo + เพิ่ม Collaborators | A | ☐ |
-| 1 | เขียน README.md | B | ☐ |
-| 1 | สร้าง `AboutMyTeam/`, `Project/` และ `TeamWorkflow.md` | A, B | ☐ |
-| 2 | สร้าง branch ส่วนตัวและ clone/pull | ทุกคน | ☐ |
-| 3 | TDD: Fizz | A | ☐ |
-| 3 | TDD: Buzz | B | ☐ |
-| 3 | TDD: FizzBuzz + Main | C | ☐ |
-| 4 | Pull Request + Merge เข้า `main` | A → B → C | ☐ |
-| 4 | รัน JUnit ทั้งหมดบน `main` | C | ☐ |
-| 5 | สร้าง `About_Author.md` บน branch ตัวเอง | ทุกคน | ☐ |
-| 6 | Commit และ Push ขึ้น Team repository | ทุกคน | ☐ |
-| 7 | ตรวจรับร่วมกันและเก็บหลักฐาน | ทุกคน | ☐ |
-
----
-
-## 5. การสื่อสารของทีม
+## 4. การสื่อสารของทีม
 
 - ช่องทางหลัก: `<LINE / Discord / อื่น ๆ>`
 - ประชุมสั้น (stand-up) ก่อนและหลังช่วง Merge
 - แจ้งในกลุ่มทุกครั้งที่เปิด Pull Request
-
----
-
-## 6. Definition of Done
-
-- [ ] ทุกส่วนมี Unit test และผ่านทั้งหมด
-- [ ] โปรแกรมแสดงผล 1-100 ถูกต้องตามเงื่อนไข Fizz / Buzz / FizzBuzz
-- [ ] ทุกคนมี branch ของตนเองและมี `About_Author.md`
-- [ ] โค้ดทั้งหมดรวมอยู่ในโฟลเดอร์ `Project/` บน `main`
-- [ ] History แสดงขั้นตอน TDD และการ Merge ชัดเจน
-- [ ] เก็บ Screenshot และลิงก์ส่งอาจารย์/ผู้ช่วยสอนแล้ว
-
----
-
-## 7. ภาพประกอบ (ถ้ามี)
-
-`<แทรกภาพ workflow หรือ branch diagram ของทีม>`
-
-```
-![Team Workflow](images/workflow.png)
-```

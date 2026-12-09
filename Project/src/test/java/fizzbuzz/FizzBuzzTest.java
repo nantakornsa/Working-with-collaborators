@@ -4,7 +4,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
 
-/** Owner: สมาชิก C  (วงจร TDD: Red -> Green -> Refactor) */
 class FizzBuzzTest {
 
     private final FizzBuzz game = new FizzBuzz();
@@ -14,9 +13,26 @@ class FizzBuzzTest {
         assertEquals("FizzBuzz", game.convert(15));
     }
 
-    // TODO (Red) เพิ่มทีละ test แล้วทำให้ผ่านก่อนเพิ่มข้อถัดไป:
-    //  - convert(3) = "Fizz", convert(5) = "Buzz", convert(1) = "1"
-    //  - convert(30), convert(45), convert(90) = "FizzBuzz"
-    //  - generate(100) มี 100 รายการ และรายการที่ 15 = "FizzBuzz"
-    //  - generate(100) รายการสุดท้าย = "Buzz"
+    @Test
+    void returnsFizzForMultipleOfThree() {
+        assertEquals("Fizz", game.convert(3));
+    }
+
+    @Test
+    void returnsBuzzForMultipleOfFive() {
+        assertEquals("Buzz", game.convert(5));
+    }
+
+    @Test
+    void returnsNumberAsStringForOtherNumbers() {
+        assertEquals("1", game.convert(1));
+    }
+
+    @Test
+    void generates100Results() {
+        assertEquals(100, game.generate(100).size());
+        assertEquals("Fizz", game.generate(100).get(2));
+        assertEquals("Buzz", game.generate(100).get(4));
+        assertEquals("FizzBuzz", game.generate(100).get(14));
+    }
 }

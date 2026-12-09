@@ -3,23 +3,35 @@ package fizzbuzz;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Owner: สมาชิก C
- * รวมกติกา Fizz / Buzz / FizzBuzz และสร้างผลลัพธ์ 1-100
- */
 public class FizzBuzz {
 
-    /** แปลงตัวเลขหนึ่งตัวเป็นผลลัพธ์ตามเงื่อนไขทั้ง 3 ข้อ */
+    private final FizzRule fizzRule = new FizzRule();
+    private final BuzzRule buzzRule = new BuzzRule();
+
     public String convert(int n) {
-        // TODO (Green): ผลคูณของทั้ง 3 และ 5 -> "FizzBuzz"
-        // อาจเรียกใช้ FizzRule / BuzzRule ตอนรวมงาน
-        throw new UnsupportedOperationException("TODO: implement FizzBuzz.convert");
+
+        if (n % 3 == 0 && n % 5 == 0) {
+            return "FizzBuzz";
+        }
+
+        if (fizzRule.apply(n).equals("Fizz")) {
+            return "Fizz";
+        }
+
+        if (buzzRule.apply(n).equals("Buzz")) {
+            return "Buzz";
+        }
+
+        return String.valueOf(n);
     }
 
-    /** คืนรายการผลลัพธ์ของตัวเลข 1..max */
     public List<String> generate(int max) {
         List<String> result = new ArrayList<>();
-        // TODO (Green): วนลูป 1..max แล้วเรียก convert
+
+        for (int i = 1; i <= max; i++) {
+            result.add(convert(i));
+        }
+
         return result;
     }
 }
