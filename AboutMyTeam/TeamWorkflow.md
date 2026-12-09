@@ -11,9 +11,9 @@
 
 | ลำดับ | ชื่อ-นามสกุล | รหัสนักศึกษา | GitHub Username | Branch | บทบาท Git | ส่วนโค้ดที่รับผิดชอบ |
 |---|---|---|---|---|---|---|
-| 1 | `<ชื่อ A>` | `<รหัส>` | `<username>` | `Name_1234` | Repo Owner | Fizz (ผลคูณของ 3) |
-| 2 | `<ชื่อ B>` | `<รหัส>` | `<username>` | `Name_5678` | Documentation Lead | Buzz (ผลคูณของ 5) |
-| 3 | `<ชื่อ C>` | `<รหัส>` | `<username>` | `Name_9012` | Integrator | FizzBuzz + Main (พิมพ์ 1-100) |
+| 1 | `นายนันทกร แสวงจิตร` | `653380043-4` | `nantakornsa` | `nantakorn_085-0` | Repo Owner | Fizz (ผลคูณของ 3) |
+| 2 | `นายพิชญพงษ์ ทองแม้น` | `673380595-7` | `pitchayapongt` | `pitchayapong_595-7` | Documentation Lead | Buzz (ผลคูณของ 5) |
+| 3 | `นางสาวกัญญาภัค ทองวิเศษ` | `673380391-3` | `kanyaphak-th06` | `kanyaphak_391-3` | Integrator | FizzBuzz + Main (พิมพ์ 1-100) |
 
 ### หน้าที่ของแต่ละบทบาท
 
@@ -131,12 +131,3 @@
 - [ ] History แสดงขั้นตอน TDD และการ Merge ชัดเจน
 - [ ] เก็บ Screenshot และลิงก์ส่งอาจารย์/ผู้ช่วยสอนแล้ว
 
----
-
-## 7. ภาพประกอบ (ถ้ามี)
-
-`<แทรกภาพ workflow หรือ branch diagram ของทีม>`
-
-```
-![Team Workflow](images/workflow.png)
-```
